@@ -1,7 +1,7 @@
 ## Hi there I am Umesh Ugale 👋
 
 # 💫 About Me:
-I am a passionate Software Engineer with expertise in full stack development.
+I am a passionate Software Engineer with expertise in full stack development and distributed systems.
 
 
 ## 🌐 Socials:
